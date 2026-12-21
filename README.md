@@ -12,6 +12,10 @@ The ANN determines the robot's movement direction based on the sensor inputs, al
 
 Unlike conventional rule-based obstacle avoidance systems, this project uses a trained neural network to generate movement decisions.
 
+<p align="center">
+  <img src="documentation/1000213498.jpg" width="500" alt="Autonomous robot">
+</p>
+
 ## System Architecture
 
 The development process is divided into two main stages:
