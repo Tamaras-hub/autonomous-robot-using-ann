@@ -4,8 +4,6 @@ An autonomous mobile robot developed using an Artificial Neural Network (ANN) to
 
 The project combines neural network training in Python with embedded implementation on an Arduino UNO, allowing the robot to perform real-time inference and control its motors autonomously.
 
-## Project Overview
-
 The robot uses two HC-SR04 ultrasonic sensors to detect obstacles on its left and right sides. Their distance measurements are normalized and processed by a previously trained Artificial Neural Network.
 
 The ANN determines the robot's movement direction based on the sensor inputs, allowing it to advance, turn left, turn right, or move backward.
